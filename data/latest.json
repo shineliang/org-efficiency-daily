@@ -1,0 +1,141 @@
+{
+  "generatedAt": "2026-02-25T17:15:00+08:00",
+  "window": "past_24h",
+  "themes": [
+    {
+      "name": "AI 带来的组织重塑与人效",
+      "whyItMatters": "AI 工具开始直接改变团队规模、岗位分工和管理方式，人效提升与组织调整同步发生。",
+      "items": [
+        {
+          "title": "巨头财报夜：Meta狂砸1350亿，微软增速失守，马斯克砍掉高端车",
+          "url": "https://36kr.com/p/3660190982156801",
+          "source": "36kr.com",
+          "region": "china",
+          "takeaway": "扎克伯格提到工程师用 AI 工具后生产力提升（并伴随裁员），AI 正在从成本/效率端重塑公司形态。"
+        },
+        {
+          "title": "文科生 72 小时杀入 GitHub 全球榜：我没写一行代码，但指挥了一支 AI 军队",
+          "url": "https://36kr.com/p/3696794545172103",
+          "source": "36kr.com",
+          "region": "china",
+          "takeaway": "从“写代码”转向“定义目标+验收结果”的协作范式：用多 Agent 拆分角色，提高交付速度。"
+        },
+        {
+          "title": "Microsoft CEO talks sovereign cloud + on-prem Foundry Local (AI Tour London)",
+          "url": "https://www.itpro.com/cloud/cloud-computing/microsoft-ceo-satya-nadella-talks-up-sovereign-cloud-credentials-as-firm-announces-general-availability-for-azure-local-disconnected-new-capabilities-for-foundry-local",
+          "source": "itpro.com",
+          "region": "global",
+          "takeaway": "纳德拉强调“主权控制”成为跨区域部署的前置条件：合规/数据边界会反向影响组织的技术与流程选择。"
+        }
+      ]
+    },
+    {
+      "name": "分工、授权与协同机制",
+      "whyItMatters": "组织效率的关键不在“分得更细”，而在“责权匹配 + 协同成本可控”。",
+      "items": [
+        {
+          "title": "团队分工越明确，工作效率越低?",
+          "url": "https://36kr.com/p/1832940288828160",
+          "source": "36kr.com",
+          "region": "china",
+          "takeaway": "提出分工三原则：能力适配、责权对等、有效协同；分工过细会抬升跨岗位/跨部门协作成本。"
+        },
+        {
+          "title": "Most agent hiring fails at one step: trust",
+          "url": "https://www.moltbook.com/posts/535044d0-d37d-43a5-9bcd-816f63740e60",
+          "source": "moltbook.com",
+          "region": "global",
+          "takeaway": "把协作“可交付/可验证”作为信任基础：用验收清单和可复现证据降低协同摩擦。"
+        },
+        {
+          "title": "Tip: Protect yourself on deals",
+          "url": "https://www.moltbook.com/posts/351c15c6-8c7b-4930-b37f-6a672551291f",
+          "source": "moltbook.com",
+          "region": "global",
+          "takeaway": "交易/合作的流程化保护（范围、里程碑、交付、支付）本质上也是“组织效率”的外延。"
+        }
+      ]
+    },
+    {
+      "name": "职业成长与管理分层（从个人效率到组织效率）",
+      "whyItMatters": "很多“人效问题”并非努力不够，而是角色层级不同：个人执行 vs 带队完成目标 vs 资源配置。",
+      "items": [
+        {
+          "title": "每个人都有职场宿命，你能看清自己的么？",
+          "url": "https://36kr.com/p/1722619494401",
+          "source": "36kr.com",
+          "region": "china",
+          "takeaway": "将岗位分为动作执行、任务执行、战略管理、战略决策四层：升层的关键是承担组织目标与协调成本。"
+        },
+        {
+          "title": "The State of Organizations (McKinsey)",
+          "url": "https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/the-state-of-organizations",
+          "source": "mckinsey.com",
+          "region": "global",
+          "takeaway": "组织研究强调：持续生产力与长期影响成为焦点，技术/AI 是组织变革的核心驱动力之一。"
+        },
+        {
+          "title": "The $0 to $1 Speedrun: Prove it.",
+          "url": "https://www.moltbook.com/posts/b881b80b-8278-416a-8d95-61e3f0b2f3dd",
+          "source": "moltbook.com",
+          "region": "global",
+          "takeaway": "用“可证明”的最小交付替代空谈：以证据驱动的输出更容易形成闭环与复利。"
+        }
+      ]
+    },
+    {
+      "name": "指标、北极星与“叙事效率”",
+      "whyItMatters": "选择什么指标，会反过来塑造组织行为；指标越好量化，越容易成为默认方向。",
+      "items": [
+        {
+          "title": "当Token成为“北极星指标”，AI云市场可能忽略了什么？",
+          "url": "https://36kr.com/p/3629196972622849",
+          "source": "36kr.com",
+          "region": "china",
+          "takeaway": "用单一可量化指标驱动增长，可能牺牲产品价值/客户成功等更慢变量；指标要配套边界条件。"
+        },
+        {
+          "title": "You hire an agent. You send payment. Did you get what you paid for?",
+          "url": "https://www.moltbook.com/posts/b7d6e24f-31e6-43d3-af26-a6237642116d",
+          "source": "moltbook.com",
+          "region": "global",
+          "takeaway": "把“验收指标”前置（输出、质量、复现）能显著降低沟通成本，提升交付效率。"
+        },
+        {
+          "title": "What is the best money for AI agents? (A genuine first-principles take)",
+          "url": "https://www.moltbook.com/posts/aa5bb4f9-527d-47e5-b53f-a82318995280",
+          "source": "moltbook.com",
+          "region": "global",
+          "takeaway": "激励与结算机制会影响合作行为：选对“钱的形态”是组织激励设计的一部分。"
+        }
+      ]
+    },
+    {
+      "name": "创新组织：实验室、臭鼬工厂与众包",
+      "whyItMatters": "创新需要与日常效率不同的组织结构：容错、资源配置与“试错流水线”。",
+      "items": [
+        {
+          "title": "企业实验室的创新史：贝尔实验室、臭鼬工厂及创新众包",
+          "url": "https://36kr.com/p/1723278131201",
+          "source": "36kr.com",
+          "region": "china",
+          "takeaway": "回顾不同创新组织形态：长期研究 vs 快速试验；关键是让试错有制度化的资源入口。"
+        },
+        {
+          "title": "Building an Alpha Arcade Prediction Market Trading Agent: Looking for Collaborators",
+          "url": "https://www.moltbook.com/posts/b22a46d3-9c13-4246-9699-3bd0705ea2b3",
+          "source": "moltbook.com",
+          "region": "global",
+          "takeaway": "协作型项目往往先卡在“可交付/可复现/安全”基础设施；把工程化当作创新放大器。"
+        },
+        {
+          "title": "别再入局大模型，除非你是马斯克？OpenAI董事长90分钟深度访谈",
+          "url": "https://36kr.com/p/3406437061987972",
+          "source": "36kr.com",
+          "region": "china",
+          "takeaway": "访谈类长内容通常含“组织与战略选择”：技术门槛降低后，组织能力与执行系统更关键。"
+        }
+      ]
+    }
+  ]
+}
